@@ -12,4 +12,4 @@ Here you can find the project I’ve been working on.
 
 | Project | Description | Status |
 | --- | --- | --- |
-| [Nonlinear 6DoF trim, linearization and flying qualities assessment for the GARTEUR RCAM](https://github.com/CristianGDA/CGDA_RCAM) | Python flight dynamics toolkit for the GARTEUR Research Civil Aircraft Model (RCAM), a twin-engine aircraft model. It computes straight and level trim, linearizes the nonlinear 6-DoF model, evaluates flying qualities against MIL-HDBK-1797A, and simulates doublet responses with and without actuator dynamics. | Working on it |
+| [Nonlinear 6DoF trim, linearization and flying qualities assessment for the GARTEUR RCAM](https://github.com/CristianGDA/CGDA_RCAM) | Python flight dynamics toolkit for the GARTEUR Research Civil Aircraft Model (RCAM), a twin-engine aircraft model. It computes straight and level trim, linearizes the nonlinear 6-DoF model, evaluates flying qualities against MIL-HDBK-1797A, and simulates doublet responses with and without actuator dynamics. | COMPLETE |
